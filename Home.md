@@ -1,3 +1,5 @@
 # Project Documentation for the Grocery App
 
 [Functional Requirements Document](https://github.com/Jportillo1/grocery/wiki/Functional-Requirements-Document)
+
+[Non-Functional Requirements](https://github.com/Jportillo1/grocery/wiki/Non-Functional-Requirements-Document)
