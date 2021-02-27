@@ -2,7 +2,7 @@
 | ID | Requirement | Priority | Comment |
 | --- | --- | --- | --- |
 |1|A user should be able to shop for groceries | High | None |
-|2|A user should be able to checkout groceries with cashier | High | Include for #1 |
+|2|A user should be able to checkout groceries with cashier | High | None|
 |3|A user should be able to redeem coupons with cashier | Low | None |
 |4|A user should be able to complain to manager | Med | None |
 |5|A user should be able to search for groceries | High | Include for #1 |
@@ -23,12 +23,12 @@
 |20|A user should be able to sort the results by price  | Med | Sort by Price ascending, descending |
 |21|A user should be able to update app | Low | None |
 |22|A user should be able to enter their info | High | Include for #6 |
-|23|A user should be able to enter and change their credit card info | High | None |
-|24|A user should be able to add and delete credit cards | High | Extends for #23|
-|25|A user should be able to choose which credit card to use at checkout | High | None | 
+|23|A user should be able to update credit card info | High | Extend for #25|
+|24|A user should be able to add and delete credit cards | High | Extends for #25|
+|25|A user should be able to choose which credit card | High | None | 
 |26|A user should be able to Add/Delete from Cart | High | Include for #7 | 
 |27|A user should be able to check Shopping List | Med | Include for #1 |
-|28|A user should be able to checkout groceries with cashier | Med | Extends for #27 |
+|28| A user should be able to check Mental List | Med | Include for #27 |
 |29|A user should be able to find Items | High | Include for #1 |
 |30|A user should be able to Check Off Shopping List | Med | Include for #1 |
 |31|A user should be able to Check-Off Mental List | Med | Extends for #30 |
@@ -39,3 +39,6 @@
 |36| A user should be able to Pay Cash |High| Extends for #35 |
 |37| A user should be able to Pay Credit |High| Extends for #35|
 |38| A user should be able to Pay Debit |High| Extends for #35|
+|39|A user should be able to sign out of profile | High | None |
+|40|A user should be able to register for profile | High | None |
+|41|A user should be able to put Item in Cart | High | Include for #1 | 
